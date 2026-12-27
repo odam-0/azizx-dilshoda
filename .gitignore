@@ -1,0 +1,10 @@
+*.session
+*.session-journal
+.env
+*.gguf
+*.safetensors
+data/
+out/
+raw/
+*.log
+__pycache__/

@@ -1,0 +1,151 @@
+# kategoriya | savol   (bo'sh qator va # bilan boshlangan qator o'qilmaydi)
+suhbat | Salom! Ishlaring qalay?
+suhbat | Bugun kayfiyatim yo'q, nima qilsam ekan?
+suhbat | O'zingni tanishtir, sen kimsan?
+suhbat | Ertaga do'stimning tug'ilgan kuni, uni qanday tabriklasam bo'ladi?
+suhbat | Kechqurun nima qilsam zerikmayman?
+suhbat | Menga bir qiziqarli fakt aytib ber.
+suhbat | Ota-onamga qanday qilib ko'proq vaqt ajratsam bo'ladi?
+suhbat | Qaysi fasl senga ko'proq yoqadi va nima uchun?
+suhbat | Do'stim mendan xafa bo'lib qoldi, qanday yarashsam bo'ladi?
+suhbat | Ertalab erta turishni qanday odat qilsam bo'ladi?
+suhbat | Menga bitta latifa aytib ber.
+suhbat | Dam olish kuni oilam bilan qayerga borsak bo'ladi?
+suhbat | Yangi ishga kirdim, birinchi kuni nimalarga e'tibor beray?
+suhbat | Rahmat, menga juda yordam berding!
+suhbat | Xayr, keyinroq yana gaplashamiz.
+til | "Kitoblarimizdan" so'zini qo'shimchalarga ajratib, har birining vazifasini tushuntir.
+til | "Bir yigitga yetmish hunar oz" maqolining ma'nosini tushuntir.
+til | "Yaxshi" so'ziga uchta sinonim va bitta antonim ayt.
+til | Ot va sifatning farqi nima? Misollar bilan tushuntir.
+til | "Men maktabga bordim" gapini kelasi zamonga o'tkaz.
+til | "Qo'li ochiq" iborasi nimani anglatadi?
+til | O'zbek tilida nechta unli tovush bor?
+til | "Ko'z" so'zi ishtirok etgan uchta ibora ayt.
+til | "Ilm olish – igna bilan quduq qazish" maqolini izohla.
+til | Shu gapdagi xatolarni to'g'irla: "Men kecha do'konga borib nonni sotib oldik."
+til | "Kel" fe'lini buyruq maylida barcha shaxslarda tusla.
+til | Kirill yozuvidagi "Тошкент шаҳри гўзал" gapini lotin yozuviga o'gir.
+til | "Bilmoq" va "tanimoq" fe'llarining farqi nima?
+til | Qo'shma gap nima? Bitta misol keltir.
+til | "Sabr tagi – sariq oltin" maqolini qachon ishlatish mumkin?
+tarix | O'zbekiston qachon mustaqillikka erishgan?
+tarix | Amir Temur kim bo'lgan va qachon yashagan?
+tarix | O'zbekistonning poytaxti qaysi shahar?
+tarix | O'zbekistonda nechta viloyat bor? Ularni sanab ber.
+tarix | Alisher Navoiy qanday asarlar yozgan?
+tarix | Samarqanddagi Registon maydoni haqida gapirib ber.
+tarix | Mirzo Ulug'bek nima bilan mashhur?
+tarix | O'zbekiston qaysi davlatlar bilan chegaradosh?
+tarix | Amudaryo va Sirdaryo qayerdan boshlanib, qayerga quyiladi?
+tarix | Orol dengizi bilan nima sodir bo'ldi?
+tarix | Bobur kim bo'lgan va qaysi davlatga asos solgan?
+tarix | Ibn Sino qaysi soha bilan mashhur?
+tarix | O'zbekiston bayrog'idagi ranglar nimani anglatadi?
+tarix | Buyuk Ipak yo'li nima edi va O'zbekiston bilan qanday bog'liq?
+tarix | O'zbekistonning eng baland tog' cho'qqisi qaysi?
+madaniyat | O'zbek palovi qanday tayyorlanadi? Bosqichma-bosqich ayt.
+madaniyat | Navro'z bayrami qachon va qanday nishonlanadi?
+madaniyat | O'zbek to'yi odatda qanday o'tadi?
+madaniyat | Sumalak qanday tayyorlanadi?
+madaniyat | O'zbek xalqining mehmondo'stligi haqida gapirib ber.
+madaniyat | Atlas va adras nima?
+madaniyat | Choyxona o'zbek hayotida qanday o'rin tutadi?
+madaniyat | Somsa qanday pishiriladi?
+madaniyat | "Hashar" so'zi nimani anglatadi?
+madaniyat | O'zbek milliy cholg'u asboblarini sanab ber.
+madaniyat | Mahalla nima va u qanday vazifalarni bajaradi?
+madaniyat | Beshik to'yi nima?
+madaniyat | Lag'mon va manti o'rtasidagi farq nima?
+madaniyat | O'zbek xalq og'zaki ijodiga misollar keltir.
+madaniyat | Kattalarni hurmat qilish o'zbek madaniyatida qanday namoyon bo'ladi?
+fan | Nima uchun osmon ko'k rangda ko'rinadi?
+fan | Fotosintez nima? Oddiy qilib tushuntir.
+fan | Yer Quyosh atrofida qancha vaqtda aylanadi?
+fan | Inson tanasida nechta suyak bor?
+fan | Suv necha gradusda qaynaydi?
+fan | Gravitatsiya nima? Bolaga tushuntirgandek ayt.
+fan | Vaksina qanday ishlaydi?
+fan | Atom nimalardan tashkil topgan?
+fan | Nima uchun qishda sovuq, yozda issiq bo'ladi?
+fan | Qon guruhlari nechta va ular qanday farqlanadi?
+fan | Elektr toki nima?
+fan | Nima uchun dengiz suvi sho'r?
+fan | Dinozavrlar qachon va nima sababdan yo'q bo'lib ketgan?
+fan | Yurak qanday ishlaydi?
+fan | Kamalak qanday paydo bo'ladi?
+matematika | 15 ni 4 ga ko'paytirsak nechchi bo'ladi?
+matematika | 144 ning kvadrat ildizi nechaga teng?
+matematika | Do'konda olma kilosi 12 000 so'm. 3,5 kilo olma necha so'm bo'ladi?
+matematika | Poyezd soatiga 80 km tezlikda yuradi. 240 km ni necha soatda bosib o'tadi?
+matematika | Ali 10 yoshda, akasi undan 2 barobar katta. 5 yildan keyin akasi necha yoshda bo'ladi?
+matematika | 2x + 6 = 20 tenglamani yech.
+matematika | 250 000 so'mning 15 foizi qancha?
+matematika | Kvadratning tomoni 7 sm. Uning yuzi va perimetri qancha?
+matematika | Bir sinfda 30 o'quvchi bor, ularning 40 foizi qizlar. Nechta o'g'il bola bor?
+matematika | Agar barcha mushuklar hayvon bo'lsa va Mosh mushuk bo'lsa, Mosh haqida nima deyish mumkin?
+matematika | 1 dan 10 gacha bo'lgan sonlar yig'indisi nechaga teng?
+matematika | Uchburchak ichki burchaklari yig'indisi necha gradus?
+matematika | Menda 5 ta olma bor edi, 2 tasini yedim, keyin 4 ta sotib oldim. Hozir nechta olmam bor?
+matematika | 3/4 va 2/3 kasrlarining qaysi biri katta?
+matematika | Bir ish 6 ishchi bilan 4 kunda tugaydi. 8 ishchi bilan necha kunda tugaydi?
+maslahat | Pulni qanday qilib tejash mumkin? Bir nechta maslahat ber.
+maslahat | Ingliz tilini tez o'rganish uchun nima qilish kerak?
+maslahat | Uyqusizlikdan qanday qutulsa bo'ladi?
+maslahat | Ish suhbatiga qanday tayyorlanish kerak?
+maslahat | Bolalarni kitob o'qishga qanday qiziqtirish mumkin?
+maslahat | Sog'lom ovqatlanish uchun nimalarga amal qilish kerak?
+maslahat | Stressni qanday kamaytirsa bo'ladi?
+maslahat | Kichik biznesni qanday boshlash mumkin?
+maslahat | Imtihonga qanday samarali tayyorlanish kerak?
+maslahat | Vaqtni to'g'ri rejalashtirish uchun qanday usullar bor?
+maslahat | Telefonga qaramlikni qanday kamaytirsa bo'ladi?
+maslahat | Yozda issiqda o'zni qanday himoya qilish kerak?
+maslahat | Birinchi marta mashina sotib olayotganda nimalarga e'tibor berish kerak?
+maslahat | Uyda qanday qilib sport bilan shug'ullanish mumkin?
+maslahat | Jamoat oldida gapirishdan qo'rqishni qanday yengish mumkin?
+ijod | Vatan haqida to'rt qatorli she'r yoz.
+ijod | Onam haqida qisqa va iliq bir matn yoz.
+ijod | Bola va uning iti haqida qisqa hikoya yoz.
+ijod | Ishxonamga bir kunlik ta'til so'rab rasmiy ariza yoz.
+ijod | Bahor haqida uch gapdan iborat tasvir yoz.
+ijod | Yangi ochilgan kafe uchun qisqa reklama matni yoz.
+ijod | Do'stimga uzoq vaqt ko'rishmaganimiz uchun xat yoz.
+ijod | Toshkent shahri haqida qisqa insho yoz.
+ijod | Tulki va qarg'a haqida ertak yoz.
+ijod | O'qituvchimga minnatdorchilik xati yoz.
+ijod | "Yomg'ir" mavzusida qisqa she'r yoz.
+ijod | Sport tadbiriga taklifnoma matnini yoz.
+ijod | Kuzgi bog' manzarasini tasvirlab ber.
+ijod | Yosh yigitga hayot haqida nasihat yoz.
+ijod | Kelajakdagi Toshkent haqida qisqa fantastik hikoya yoz.
+tarjima | Ingliz tilidan o'zbekchaga tarjima qil: "The weather is very nice today, let's go for a walk."
+tarjima | Rus tilidan o'zbekchaga tarjima qil: "Я очень рад тебя видеть."
+tarjima | Ingliz tilidan tarjima qil: "I have been learning programming for two years."
+tarjima | "Thank you for your help" iborasini o'zbekchaga tarjima qil.
+tarjima | Rus tilidan tarjima qil: "Где находится ближайшая аптека?"
+tarjima | Ingliz tilidan tarjima qil: "Knowledge is power."
+tarjima | "Kitob o'qish foydali" gapini ingliz tiliga tarjima qil.
+tarjima | Rus tilidan tarjima qil: "Сегодня я опоздал на работу из-за пробки."
+tarjima | Ingliz tilidan tarjima qil: "Could you please send me the report by Friday?"
+tarjima | "Ertaga soat uchda uchrashamiz" gapini rus tiliga tarjima qil.
+tarjima | Ingliz tilidan tarjima qil: "Every cloud has a silver lining."
+tarjima | Rus tilidan tarjima qil: "Мне нужно купить хлеб и молоко."
+tarjima | Ingliz tilidan tarjima qil: "She is the best teacher in our school."
+tarjima | Ingliz tilidan tarjima qil: "Don't put off until tomorrow what you can do today."
+tarjima | Rus tilidan tarjima qil: "Сколько стоит этот телефон?"
+texnika | Kompyuter sekin ishlasa nima qilish kerak?
+texnika | Sun'iy intellekt nima? Oddiy qilib tushuntir.
+texnika | Internet qanday ishlaydi?
+texnika | Kuchli parol qanday tuziladi?
+texnika | Dasturlashni qaysi tildan boshlash yaxshi?
+texnika | Telefon batareyasini uzoq ishlatish uchun nima qilish kerak?
+texnika | Wi-Fi va mobil internetning farqi nima?
+texnika | Firibgarlar telefon orqali qanday aldashadi va ulardan qanday saqlanish mumkin?
+texnika | Bulutli xotira (cloud) nima?
+texnika | Python tilida ekranga "Salom dunyo" chiqaradigan kod yoz.
+texnika | Operatsion tizim nima?
+texnika | Kompyuterga virus tushganini qanday bilsa bo'ladi?
+texnika | Elektron pochta (email) qanday ochiladi?
+texnika | RAM va xotira (SSD) farqi nima?
+texnika | Ijtimoiy tarmoqlarda shaxsiy ma'lumotlarni qanday himoya qilish kerak?
