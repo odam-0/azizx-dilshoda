@@ -1,4 +1,4 @@
-# Dilshoda: Uzbek LLM on a single consumer GPU
+# Azizx Dilshoda: Uzbek LLM on a single consumer GPU
 
 An Uzbek-language assistant model trained at home on one RTX 4060 (8 GB), small enough to run on a laptop with a 4 GB GTX 1650.
 
