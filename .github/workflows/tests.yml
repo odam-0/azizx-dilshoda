@@ -1,0 +1,18 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover tests
+      - name: Syntax of the training scripts
+        run: |
+          python -m compileall -q train eval
+          for f in train/*.sh eval/*.sh; do bash -n "$f"; done
