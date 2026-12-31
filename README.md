@@ -29,7 +29,6 @@ Full notes in `eval/SOLISHTIRUV.md` (in Uzbek). VRAM at 8k context: ~3.0 GB, so 
 ```
 train/   prep.py (data mix) · train_uz.py (CPT / SFT) · run_train.sh (both stages) · merge_ckpt.py · to_gguf.sh · final_eval.sh
 eval/    questions.txt (150 questions) · ask.py · score.py · bench_rt.sh (llama.cpp / LM Studio / Ollama speed)
-tests/   tests of the evaluation scripts
 tools/   holat.ps1 (live progress window) · start-to.ps1 / stop-at.ps1 (run the train up to a checkpoint)
 ```
 
@@ -39,13 +38,7 @@ tools/   holat.ps1 (live progress window) · start-to.ps1 / stop-at.ps1 (run the
 python train/prep.py                 # builds data/cpt.jsonl and data/sft.jsonl from the raw sets
 bash train/run_train.sh              # CPT, then SFT; "resume" continues from the last checkpoint
 bash train/to_gguf.sh out/sft/merged uz-sft
-python eval/ask.py uz-sft 8096       # 150 questions against a running llama-server; RESUME=1 goes on after a stop
-python eval/score.py uz-sft          # repeat loops, Cyrillic, cut answers, speed
-python eval/score.py --table base uz-sft   # several models as a Markdown table
-```
-
-```bash
-python -m unittest discover tests     # tests of the evaluation scripts, no model or GPU needed
+python eval/ask.py uz-sft 8096       # 150 questions against a running llama-server
 ```
 
 Paths in the scripts point to the author's machine (`E:\vl-train\...`); change them to yours. Notifications use `eval/tg_send.py` with `TG_BOT_TOKEN` and `TG_CHAT_ID` env vars.
@@ -54,4 +47,4 @@ Training data is not included: some sets cannot be redistributed. `prep.py` show
 
 ## Author
 
-Azizbek Saidov, Tashkent. Projects: [aziz-works.pages.dev](https://aziz-works.pages.dev)
+Azizbek Saidov, Tashkent. Projects: [aziz-works.netlify.app](https://aziz-works.netlify.app)
