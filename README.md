@@ -47,4 +47,4 @@ Training data is not included: some sets cannot be redistributed. `prep.py` show
 
 ## Author
 
-Azizbek Saidov, Tashkent. Projects: [aziz-works.netlify.app](https://aziz-works.netlify.app)
+Azizbek Saidov, Tashkent. Projects: [aziz-works.pages.dev](https://aziz-works.pages.dev)
