@@ -34,6 +34,13 @@ class Score(unittest.TestCase):
             self.assertEqual(score.score([row(f"{GOOD} {letter}")])["cyrillic"], 1, letter)
         self.assertEqual(score.score([row(GOOD)])["cyrillic"], 0)
 
+    def test_table_puts_the_best_model_first(self):
+        bad = score.score([row("ha " * 30, "length")] * 2)
+        good = score.score([row(GOOD)] * 2)
+        lines = score.table({"bad": bad, "good": good}).splitlines()
+        self.assertEqual(lines[2], "| good | 50 tok/s | 0 / 2 | 0 | 0 |")
+        self.assertTrue(lines[3].startswith("| bad |"))
+
 
 if __name__ == "__main__":
     unittest.main()

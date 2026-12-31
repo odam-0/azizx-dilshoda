@@ -39,6 +39,8 @@ python train/prep.py                 # builds data/cpt.jsonl and data/sft.jsonl 
 bash train/run_train.sh              # CPT, then SFT; "resume" continues from the last checkpoint
 bash train/to_gguf.sh out/sft/merged uz-sft
 python eval/ask.py uz-sft 8096       # 150 questions against a running llama-server
+python eval/score.py uz-sft          # repeat loops, Cyrillic, cut answers, speed
+python eval/score.py --table base uz-sft   # several models as a Markdown table
 ```
 
 Paths in the scripts point to the author's machine (`E:\vl-train\...`); change them to yours. Notifications use `eval/tg_send.py` with `TG_BOT_TOKEN` and `TG_CHAT_ID` env vars.
