@@ -38,7 +38,7 @@ tools/   holat.ps1 (live progress window) · start-to.ps1 / stop-at.ps1 (run the
 python train/prep.py                 # builds data/cpt.jsonl and data/sft.jsonl from the raw sets
 bash train/run_train.sh              # CPT, then SFT; "resume" continues from the last checkpoint
 bash train/to_gguf.sh out/sft/merged uz-sft
-python eval/ask.py uz-sft 8096       # 150 questions against a running llama-server
+python eval/ask.py uz-sft 8096       # 150 questions against a running llama-server; RESUME=1 goes on after a stop
 python eval/score.py uz-sft          # repeat loops, Cyrillic, cut answers, speed
 python eval/score.py --table base uz-sft   # several models as a Markdown table
 ```
